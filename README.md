@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-dup-skill-trust-plane.png" alt="dup-skill-trust-plane — Verifiable Trust Plane for AI Agents" width="880" />
+  </a>
+</p>
+
 # DUP Skill Trust Plane
 
 [![ci](https://github.com/Gruver87/dup-skill-trust-plane/actions/workflows/ci.yml/badge.svg)](https://github.com/Gruver87/dup-skill-trust-plane/actions/workflows/ci.yml)
